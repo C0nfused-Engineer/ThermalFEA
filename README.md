@@ -99,7 +99,7 @@ ThermalFEA takes a STEP model of an engine component, meshes it with Gmsh, lets 
 | Requirement | Notes |
 |---|---|
 | **MATLAB** | R2022a or newer recommended. The code uses `uifigure`, `uilamp`, and `clim`. |
-| **Gmsh** | Any recent 4.x release. The default path is `resources\gmsh.exe`, and you can change it in Settings. |
+| **Gmsh** | Any recent 4.x release, downloaded separately from [gmsh.info](https://gmsh.info/#Download). The default path is `resources\gmsh.exe`, and you can change it in Settings. |
 | **OS** | Developed on Windows. Several default paths use `\` separators. |
 | **Toolboxes** | None required beyond base MATLAB. |
 
@@ -109,7 +109,7 @@ ThermalFEA takes a STEP model of an engine component, meshes it with Gmsh, lets 
 
 1. Clone or copy the repository into a folder on your machine.
 2. Add the `functions/` folder to the MATLAB path (`addpath('functions')` or **Set Path**). The GUI adds only its own folder to the path, not `functions/`.
-3. Put a Gmsh executable in `resources/`, or point the Settings tab at an existing install.
+3. Download Gmsh from [gmsh.info](https://gmsh.info/#Download) and put `gmsh.exe` in `resources/`, or point the Settings tab at an existing install. Gmsh isn't bundled with this repo.
 4. Make sure `resources/` contains at least one solid material `.mat` file and one fluid material `.mat` file (see [Materials](#materials)). The repo doesn't include any, so create them with `add_material`.
 5. **Remove any old backup copies of pipeline files from the MATLAB path** (see [Gotchas](#troubleshooting--gotchas)).
 
@@ -280,7 +280,7 @@ ThermalFEA/
 ├── LICENSE
 ├── functions/                # Pipeline functions (see below)
 ├── resources/
-│   ├── gmsh.exe
+│   ├── gmsh.exe              # Downloaded separately, not tracked
 │   └── <material>.mat ...
 ├── projects/                 # Default location for new projects
 │   └── <project_name>/

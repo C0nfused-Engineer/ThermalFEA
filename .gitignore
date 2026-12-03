@@ -1,0 +1,7 @@
+# Gmsh is downloaded separately (see README)
+resources/gmsh.exe
+*.exe
+
+# Per-user project data
+projects/
+last_project.tfea
